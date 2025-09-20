@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Loop Practice</title>
+    <style>
+        .counter{
+            width: 100px;
+            height: 40px;
+            border: 1px solid grey;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+        }
+        .mainContainerToggle{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+        #toggleDiv{
+            width: 300px;
+            height: auto;
+            border: 1px solid grey;
+            padding: 10px;
+            margin-top: 20px;
+            color: black;
+        }
+        .toggleP{
+            text-align: justify;
+        }
+        #lightToggleBtn, #darkToggleBtn{
+            width: 100px;
+            height: 30px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        #lightToggleBtn{
+            background-color: #f0f0f0;
+            color: black;
+        }
+        #lightToggleBtn:hover {
+            background-color: white;
+        }
+        #darkToggleBtn{
+            background-color: black;
+            color: white;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- To control elements -->
+    <!-- 1) -->
+    <img src="./Pics/Revo (1).png" alt="Revo" id="revo" style="width:500px; height:auto;"><br><br>
+    <!-- 2) -->
+    <p id="newPara" style="display: none;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi cumque dignissimos possimus sint illo nemo quas voluptatibus sequi explicabo blanditiis eum, eos quae nostrum aperiam, voluptas placeat quasi delectus praesentium!</p>
+    <button id="paraBtn">Show Text</button><br><br>
+    <!-- Level 3: Events -->
+    <!-- 1) -->
+    <img src="./Pics/Revo (1).png" alt="Revo" id="revoOfEvent" style="width:500px; height:auto;">
+    <!-- 2) -->
+    <ul id="list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+    </ul>
+    <button id="listBtn">Add into List</button>
+    <br><br>
+    <!-- Level 4: A Little Advanced -->
+    <!-- 1) -->
+    <div style="display: flex; flex-direction: row; align-items: center; gap: 10px;">
+        <button id="decrementBtn">Decrement</button>
+        <h2 class="counter" id="counter" style="text-align: center;">0</h2>
+        <button id="incrementBtn">Increment</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+    <!-- 2) -->
+    <form id="nameForm">
+        <input type="text" id="formName" placeholder="Enter your name" required>
+        <button id="nameBtn">Submit</button>
+        <p id="nameDisplay"></p>
+    </form>
+    <!-- 3) -->
+    <div class="mainContainerToggle">
+        <div class="toggleDiv" id="toggleDiv">
+            <p class="toggleP" id="toggleP">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita necessitatibus soluta vero amet! Veniam impedit cupiditate nemo repudiandae corporis quas odio id sint accusantium iusto, quos perferendis. Adipisci, vero deserunt!</p>
+            <button id="lightToggleBtn">Light Mode</button>
+            <button id="darkToggleBtn">Dark Mode</button>
+        </div>
+    </div>
+    <br><br>
+    <script src="index.js"></script>
+</body>
+</html>
